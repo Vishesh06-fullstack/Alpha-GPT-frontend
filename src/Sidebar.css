@@ -1,0 +1,121 @@
+
+.sidebar {
+    background: #171717;
+    color: #b4b4b4;
+    height: 100dvh;
+    width: 280px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 12px;
+    transition: transform 0.3s ease;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.sidebar button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ececec;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.sidebar button span {
+    font-size: 16px;
+}
+
+.logo {
+    height: 28px;
+    width: 28px;
+    background: #fff;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.history {
+    margin: 15px 0;
+    padding: 5px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.history li {
+    list-style: none;
+    cursor: pointer;
+    padding: 12px 35px 12px 10px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.history li:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.history li.highlighted,
+.highlighted {
+    background: rgba(180, 180, 180, 0.12);
+    border-radius: 8px;
+}
+
+.fa-trash {
+    opacity: 0;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.history li:hover .fa-trash {
+    opacity: 1;
+    color: white;
+}
+
+.fa-trash:hover {
+    color: #f87171 !important;
+}
+
+.sign {
+    padding: 15px 5px;
+    margin: 0;
+    font-size: 13px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: min(280px, 85vw);
+        min-width: 0;
+        transform: translateX(-100%);
+        box-shadow: 8px 0 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .fa-trash {
+        opacity: 1;
+    }
+}

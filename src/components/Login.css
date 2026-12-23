@@ -1,0 +1,117 @@
+/* Login.css - ChatGPT-style dark login */
+
+/* Page background (only applies on pages that contain .login) */
+body:has(.login) {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #212121;
+  font-family: "Söhne", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Card */
+.login {
+  width: 100%;
+  max-width: 400px;
+  margin: 20px;
+  padding: 40px 32px;
+  background: #2f2f2f;
+  border: 1px solid #3e3e3e;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.login h1 {
+  margin: 0 0 28px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #ececec;
+  letter-spacing: -0.3px;
+}
+
+/* Form */
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.login input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  color: #ececec;
+  background: #212121;
+  border: 1px solid #4a4a4a;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login input::placeholder {
+  color: #8e8e8e;
+}
+
+.login input:hover {
+  border-color: #6b6b6b;
+}
+
+.login input:focus {
+  border-color: #10a37f;
+  box-shadow: 0 0 0 3px rgba(16, 163, 127, 0.25);
+}
+
+/* Fix ugly browser autofill background */
+.login input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #212121 inset;
+  -webkit-text-fill-color: #ececec;
+  caret-color: #ececec;
+}
+
+/* Button */
+.login button {
+  margin-top: 6px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: #10a37f;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.login button:hover {
+  background: #0e8f6f;
+}
+
+.login button:active {
+  transform: scale(0.98);
+}
+
+.login button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .login {
+    padding: 32px 22px;
+  }
+
+  .login h1 {
+    font-size: 24px;
+  }
+}
+
+.link{
+    color: rgb(162, 162, 180);
+}

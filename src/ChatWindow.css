@@ -1,0 +1,182 @@
+
+.chatWindow {
+    background: #212121;
+    height: 100dvh;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.navbar > span {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.userIcon {
+    margin: 0;
+}
+
+.usericon {
+    background: #339cff;
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.menuToggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #ececec;
+    font-size: 20px;
+    padding: 8px;
+}
+
+.chatInput {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.inputBox {
+    width: 100%;
+    max-width: 760px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.inputBox:focus-within {
+    border-color: rgba(51,156,255,0.5);
+    box-shadow: 0 0 0 3px rgba(51,156,255,0.1);
+}
+
+.inputBox input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background: rgba(255,255,255,0.05);
+    color: #ececec;
+    padding: 18px 55px 18px 18px;
+    font-size: 16px;
+    border-radius: 14px;
+    outline: none;
+}
+
+.inputBox input::placeholder {
+    color: #999;
+}
+
+#submit {
+    cursor: pointer;
+    height: 38px;
+    width: 38px;
+    font-size: 18px;
+    right: 8px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#submit:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.info {
+    font-size: 12px;
+    padding: 8px;
+    color: #999;
+}
+
+.dropDown {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 170px;
+    background: #323232;
+    padding: 6px;
+    border-radius: 10px;
+    text-align: left;
+    z-index: 101;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.dropDownItem {
+    font-size: 14px;
+    margin: 3px 0;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.dropDownItem:hover {
+    background: rgba(180,180,180,0.1);
+}
+
+.dropDownItem.logout:hover {
+    background: #dc2626;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .menuToggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar {
+        padding: 0 12px;
+        min-height: 58px;
+    }
+
+    .navbar > span {
+        font-size: 16px;
+    }
+
+    .chatInput {
+        padding: 10px 12px;
+    }
+
+    .inputBox input {
+        padding: 15px 50px 15px 14px;
+        font-size: 15px;
+    }
+
+    .info {
+        font-size: 10px;
+    }
+
+    .dropDown {
+        right: 12px;
+    }
+}
