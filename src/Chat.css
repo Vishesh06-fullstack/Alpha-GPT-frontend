@@ -59,6 +59,9 @@
     border-radius: 10px;
 }
 
+.header{
+    font-size: 1rem;
+}
 @media (max-width: 768px) {
     .chats {
         padding: 20px 14px;
@@ -78,5 +81,8 @@
     .gptDiv pre {
         font-size: 12px;
         padding: 10px;
+    }
+    .header{
+        font-size: 0.8rem;
     }
 }
