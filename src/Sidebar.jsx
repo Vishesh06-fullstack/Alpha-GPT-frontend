@@ -1,5 +1,6 @@
 import "./Sidebar.css";
 import { use, useContext, useEffect } from "react";
+import chatgpt from "./assets/chatgpt.png";
 import React from 'react'
 
 
@@ -87,7 +88,7 @@ const Sidebar = ({isOpen,onClose}) => {
       
     {/* new chatbutton */}
       <button onClick={createNewChat}>
-        <img  className="logo" src="src/assets/chatgpt.png" alt="chatgpt"/>
+        <img  className="logo" src={chatgpt} alt="chatgpt"/>
         <span><i className="fa-solid fa-pen-to-square"></i></span>
       </button>
 
